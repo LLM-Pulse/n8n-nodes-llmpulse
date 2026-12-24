@@ -114,6 +114,15 @@ npm run lint    # eslint with eslint-plugin-n8n-nodes-base
 - [LLM Pulse API documentation](https://llmpulse.ai/api-docs)
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/community-nodes/)
 
+## Related LLM Pulse repositories
+
+- **[llmpulse-mcp](https://github.com/LLM-Pulse/llmpulse-mcp)**: Runnable MCP server wrapper for Claude, ChatGPT, Cursor, VS Code, Codex and Gemini CLI
+- **[llmpulse-cli](https://github.com/LLM-Pulse/llmpulse-cli)**: Native Rust CLI for the LLM Pulse AI visibility REST API
+- **[llm-pulse-plugin](https://github.com/LLM-Pulse/llm-pulse-plugin)**: Official LLM Pulse plugin for Cursor and Grok Bot
+- **[llmpulse-tracking-strategy-builder](https://github.com/LLM-Pulse/llmpulse-tracking-strategy-builder)**: Agent skill for building an AI visibility tracking strategy on LLM Pulse
+- **[LLM-Pulse.github.io](https://github.com/LLM-Pulse/LLM-Pulse.github.io)**: Public API documentation, OpenAPI specs and AI search guide
+- **Official REST API SDKs**: [TypeScript](https://github.com/LLM-Pulse/llmpulse-typescript) · [Python](https://github.com/LLM-Pulse/llmpulse-python) · [Rust](https://github.com/LLM-Pulse/llmpulse-rust) · [Ruby](https://github.com/LLM-Pulse/llmpulse-ruby) · [PHP](https://github.com/LLM-Pulse/llmpulse-php)
+
 ## License
 
 MIT
